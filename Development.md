@@ -21,3 +21,8 @@ python3 setup.py update_catalog
 ### Compile mo files
 
 This step is performed automatically when installing the package or building the package and does not need to be done manually. For this reason you should not commit the compiled mo files to the repo.
+
+For the development, however, the translations must be compiled. This can be done with the following command in the root directory of your local repo copy:
+```commandline
+python3 setup.py compile_catalog
+```
