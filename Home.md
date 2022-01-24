@@ -1,3 +1,3 @@
-- [Interaction examples](../Interaction-examples)
-- [FAQ](../FAQ)
-- [Development](../Development)
+- [[Interaction examples|Interaction examples]]
+- [[FAQ|FAQ]]
+- [[Development|Development]]
