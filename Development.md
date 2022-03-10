@@ -1,6 +1,15 @@
 If you would like to participate in the development of the skill, you will find important information below.
 
-## Translations
+## Add translation for a new locale
+
+If you want to add a new locale, you can do so by following the steps below:
+
+1. Create a new folder path according to the schema `<local-iso>/LC_MESSAGES` in the existing folder `jellyfin_alexa_skill/locales`
+2. Copy the existing english `skill.po` [file](https://github.com/infinityofspace/jellyfin_alexa_skill/blob/main/jellyfin_alexa_skill/locales/en/LC_MESSAGES/skill.po) in your newly created `LC_MESSAGES` folder from step 1.
+3. Now you can start with the actual translation. You only have to add the translations in the string of `msgstr`, the text to be translated is in the `msgid`. You have to make sure that the original text of `msgid` remains unchanged, because this is needed for the assignment of the translation. Some texts contain certain tokens which must not be changed because they are used for inserting dynamic content (for example `{title}` or `{by_artist}`) or for pauses in speech (for example `<break/>`).
+4. When you are done with the translation, you can now create a Pull Request with your new locale.
+
+## Translations during development
 
 If you want texts that will be presented to the user, then add the decorator `@translate` to the handler function. This adds to the function a `GNUTranslations` object parameter named `translations`. In the function you can then internationalize texts with `translation.gettext("my text")`. Each text modification must go through the following 2 steps for internationalization update.
 
