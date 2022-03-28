@@ -1,3 +1,4 @@
+- [[Installation|Installation]]
 - [[Interaction examples|Interaction examples]]
 - [[FAQ|FAQ]]
 - [[Development|Development]]
