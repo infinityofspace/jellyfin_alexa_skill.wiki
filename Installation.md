@@ -5,8 +5,7 @@ Before you begin, make sure you meet the following requirements:
 - up-to-date Jellyfin Server with public or local access
 - free Amazon developer account
 - python 3.7+ or docker and docker-compose installed
-- optional:
-    - free ngrok account to tunnel the server and skill if you're running a local access server
+- server with public access on port 443 with SSL/TLS more precisely a domain (If you have only one local reachable server, you can use common services to tunnel the public request solve this problem. You can find some examples [here](https://github.com/infinityofspace/jellyfin_alexa_skill/wiki/Local-access-server).)
 
 ---
 
@@ -54,13 +53,10 @@ file will be used again later.
 
 Now you are ready to perform the actual installation and startup, you have two options to use the project:
 
-1. use docker:
-    - use the prebuild images on [Github container registry](ghcr.io/infinityofspace/jellyfin_alexa_skill) and start the skill:
+1. use docker [recommend]:
+    - use the prebuild image:
       ```commandline
-      docker run \
-      -v /path/to/the/skill.conf:/var/lib/jellyfin_alexa_skill/config/skill.conf \
-      -v /path/to/persistence/skill/data:/var/lib/jellyfin_alexa_skill/data \
-      ghcr.io/infinityofspace/jellyfin_alexa_skill:latest
+      docker pull ghcr.io/infinityofspace/jellyfin_alexa_skill:latest
       ```
    - or you can build the image locally by cloning this repo and checkout a desired release version for example `0.3.1` (you can find all releases [here](https://github.com/infinityofspace/jellyfin_alexa_skill/releases)):
       ```commandline
@@ -69,36 +65,20 @@ Now you are ready to perform the actual installation and startup, you have two o
       git checkout 0.3.1
       docker build -t jellyfin_alexa_skill:latest .
       ```
-      Now start the skill:
-      ```commandline
-      docker run \
-      -v /path/to/the/skill.conf:/var/lib/jellyfin_alexa_skill/config/skill.conf \
-      -v /path/to/persistence/skill/data:/var/lib/jellyfin_alexa_skill/data \
-      jellyfin_alexa_skill:latest
-      ```
 
 OR
 
 2. with pip:
-    - install:
-        - from pypi:
-          ```commandline
-          pip3 install jellyfin_alexa_skill
-          ```
-        - you can also install from source, clone the repo and checkout a desired release version for example `0.3.1` (you can find all releases [here](https://github.com/infinityofspace/jellyfin_alexa_skill/releases)):
-          ```commandline
-          git clone https://github.com/infinityofspace/jellyfin_alexa_skill
-          cd jellyfin_alexa_skill
-          git checkout 0.3.1
-          python3 setup.py install
-          ```
-    - start the skill: `jellyfin_alexa_skill --config /path/to/skill.conf --data /path/to/skill/data/`
+    - install from pypi:
+        ```commandline
+        pip3 install jellyfin_alexa_skill
+        ```
+    - install from source, clone the repo and checkout a desired release version for example `0.3.1` (you can find all releases [here](https://github.com/infinityofspace/jellyfin_alexa_skill/releases)):
+        ```commandline
+        git clone https://github.com/infinityofspace/jellyfin_alexa_skill
+        cd jellyfin_alexa_skill
+        git checkout 0.3.1
+        python3 setup.py install
+        ```
 
-_Note: The default path for the skill.conf file is `/home/user/.jellyfin_alexa_skill/config/skill.conf` and for the
-skill data path it is `/home/user/.jellyfin_alexa_skill/data`. You can adjust the paths with the `config` and `data` or
-as environment variables `JELLYFIN_ALEXA_SKILL_CONFIG` and `JELLYFIN_ALEXA_SKILL_DATA`. Make sure the `skill.conf` is
-writeable._
-
-Now activate the skill in your Alexa app and link your Jellyfin account. Now you can use the skill with your Alexa
-enabled devices.
-Since this skill is in development mode, only Alexa devices associated with the account that created the skill can use it. Thus, your skill is "private" and cannot be used by other people.
+Now you are ready to start and use the skill. Go to the usage [help page](https://github.com/infinityofspace/jellyfin_alexa_skill/wiki/Usage) for more information.
