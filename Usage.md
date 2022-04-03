@@ -23,6 +23,8 @@ There are the following environment variables:
 
 _Note: program arguments take precedence over environment variables_
 
+You can find a docker-compose example [here](https://github.com/infinityofspace/jellyfin_alexa_skill/blob/main/docker-compose.yml).
+
 ---
 
 ### Pip / local setup.py installation
@@ -66,5 +68,7 @@ Source:
     https://github.com/infinityofspace/jellyfin_alexa_skill
 ```
 
-Now activate the skill in your Alexa app and link your Jellyfin account. The first start might take a few moments, since the entire skill must be set up at the first startup. You can now use the skill with all your Alexa enabled devices.
-Since this skill is in development mode, only Alexa devices associated with the account that created the skill can use it. Thus, your skill is "private" and cannot be used by other people.
+Now activate the skill in your Alexa app and link your Jellyfin account. The first start might take a few moments, since the entire skill must be set up at the first startup. Since the skill does not handle TLS termination, make sure that this is done accordingly, for example with a reverse proxy. Examples of using the skill with an only local access server can be found here.
+
+You can now use the skill with all your Alexa enabled devices. Since this skill is in development mode, only Alexa devices associated with the account that created the skill can use it. Thus, your skill is "private" and cannot be used by other people.
+
