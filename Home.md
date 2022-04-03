@@ -1,4 +1,5 @@
 - [[Installation|Installation]]
+- [[Local access server|Local access server]]
 - [[Interaction examples|Interaction examples]]
 - [[FAQ|FAQ]]
 - [[Development|Development]]
