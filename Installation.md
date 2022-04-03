@@ -47,9 +47,9 @@ The initial setup requires several steps:
 _Note: The Skill id is needed for the interaction with the Alexa Skill. The SMAPI access is needed for the automatic
 setup of the skill._
 
-Use this [config file](skill.conf) and adjust the values which are commented as `required` in the config file. Save the
+Use this [config file](https://github.com/infinityofspace/jellyfin_alexa_skill/blob/main/skill.conf) and adjust the values which are commented as `required` in the config file. Save the
 file in a safe place, because the file contains sensitive credentials. Also remember the save path, because the config
-file will be used again later.
+file will be used again later. The config must also be writable.
 
 Now you are ready to perform the actual installation and startup, you have two options to use the project:
 
