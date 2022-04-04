@@ -1,6 +1,6 @@
 - [[Installation|Installation]]
-- [[Usage|Usage]]
 - [[Local access server|Local access server]]
+- [[Usage|Usage]]
 - [[Interaction examples|Interaction examples]]
 - [[FAQ|FAQ]]
 - [[Development|Development]]
