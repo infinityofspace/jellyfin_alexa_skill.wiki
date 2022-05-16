@@ -1,5 +1,9 @@
 If you would like to participate in the development of the skill, you will find important information below.
 
+## Notice
+
+If you also test your skill (for code changes or translations) you should consider setting the `force_reset_skill` attribute in the `skill.conf` to `true`. This ensures that all previous customization whether automatic or in the Alexa Web Console, are overwritten with the current local skill models and manifest. However, this significantly increases the startup time of the skill, since the skill models for the various supported languages must first be created in the cloud, which can take several seconds.
+
 ## Add translation for a new locale
 
 If you want to add a new locale, you can do so by following the steps below:
