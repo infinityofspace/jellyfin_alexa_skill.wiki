@@ -8,7 +8,7 @@ If you also test your skill (for code changes or translations) you should consid
 
 [![Crowdin](https://badges.crowdin.net/jellyfin-alexa-skill/localized.svg)](https://crowdin.com/project/jellyfin-alexa-skill)
 
-![Translation status](https://badges.awesome-crowdin.com/translation-15269428-515640.png)
+![Translation status](https://badges.awesome-crowdin.com/translation-15269428-515640-update.png)
 
 If you would like to help with the translations, you can simply join the [Crowdin project](https://crowdin.com/project/jellyfin-alexa-skill) and help translate one of the Alexa supported languages.
 
